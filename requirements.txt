@@ -1,0 +1,12 @@
+langchain==0.3.27
+langchain-core==0.3.83
+langchain-community==0.3.29
+langchain-openai==0.3.33
+langchain-chroma==0.2.6
+langchain-experimental==0.3.4
+chromadb==1.0.21
+sentence-transformers
+rank-bm25
+pypdf
+gradio
+torch

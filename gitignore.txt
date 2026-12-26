@@ -1,0 +1,13 @@
+# Secrets
+.env
+*.key
+
+# Runtime files created by the notebook
+Data/
+logs/
+logs.zip
+chroma/
+
+# Python and notebooks
+__pycache__/
+.ipynb_checkpoints/
