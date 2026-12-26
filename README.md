@@ -43,7 +43,7 @@ Gradio chat interface
 | Arabic normalisation for BM25 (أ/إ/آ → ا, ة → ه, ى → ي, no diacritics) | Users rarely spell consistently, so "احس" should match "أحس" |
 | Multilingual embeddings and reranker (`BAAI/bge-m3`, `BAAI/bge-reranker-v2-m3`) | Handles Arabic, plus English questions and attacks |
 | Relevance threshold on the reranker score | If nothing in the data is relevant, the bot returns a fixed fallback instead of letting the LLM improvise. This is the main defence against off-topic questions and made-up answers |
-| Crisis check before everything else | Messages matching known self-harm phrases get the helpline numbers immediately, before any other check. If the message also mentions a friend or relative, this check is skipped so the bot can give advice on supporting them |
+| Crisis check before everything else | Messages matching known self-harm phrases get the helpline numbers immediately, before the injection and off-topic checks. Messages over 800 characters are asked to be shortened first. If the message also mentions a friend or relative, this check is skipped so the bot can give advice on supporting them |
 | Number check on every answer | Any number not found in the knowledge base (a phone number, price or date) is treated as invented and blocked |
 | Temperature 0 | Fewer made-up answers |
 
